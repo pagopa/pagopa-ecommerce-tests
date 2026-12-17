@@ -5,7 +5,7 @@ import { PaymentMethod, createActivationRequest, createAuthorizationRequest, cre
 import { NewTransactionResponse } from "../generated/ecommerce-v1/NewTransactionResponse";
 import { CreateSessionResponse } from "../generated/ecommerce-v1/CreateSessionResponse";
 import { CalculateFeeResponse } from "../generated/ecommerce-v2/CalculateFeeResponse";
-import { TransactionStatusEnum } from "../generated/ecommerce-v1/TransactionStatus";
+import { TransactionStatusEnum } from "../generated/ecommerce-v2/TransactionStatus";
 import { AmountEuroCents } from "../generated/ecommerce-v1/AmountEuroCents";
 
 const config = getConfigOrThrow();
