@@ -4,37 +4,43 @@ trigger: none
 parameters:
   - name: "DESCRIPTION"
     type: string
-    default: "Load test"
+    default: "HAProxy BLUE UAT test"
   - name: "rate"
     displayName: "rate"
     type: string
-    default: "10"
+    default: "1"
   - name: "duration"
     displayName: "Duration (e.g. 10s)"
     type: string
+    default: "10s"
   - name: "rampingDuration"
     displayName: "Ramping Duration (e.g. 10s)"
     type: string
+    default: "5s"
   - name: "preAllocatedVUs"
     displayName: "preAllocatedVUs"
     type: string
-    default: "10"
+    default: "2"
   - name: "maxVUs"
     displayName: "maxVUs"
     type: string
-    default: "10"
+    default: "5"
   - name: "TEST_MAIL_FROM"
     displayName: "TEST_MAIL_FROM"
     type: string
+    default: "test@example.com"
   - name: "TEST_MAIL_TO"
     displayName: "TEST_MAIL_TO"
     type: string
+    default: "test@example.com"
   - name: "NOTICE_CODE_PREFIX"
     displayName: "NOTICE_CODE_PREFIX"
     type: string
+    default: "3111"
   - name: "URL_BASE_PATH"
     displayName: "URL_BASE_PATH"
     type: string
+    default: "https://haproxy.ecommerce.internal.uat.platform.pagopa.it/pagopa-ecommerce-payment-requests-service"
     values:
       - "https://api.uat.platform.pagopa.it/ecommerce/payment-methods-service/v1"
       - "https://api.uat.platform.pagopa.it/ecommerce/payment-requests-service/v1"
@@ -49,9 +55,11 @@ parameters:
   - name: "PAYMENT_METHOD_NAME"
     displayName: "PAYMENT_METHOD_NAME"
     type: string
+    default: "CP"
   - name: "SCRIPT"
     displayName: "Script name"
     type: string
+    default: "soak-test-verification"
     values:
       - soak-test-notifications
       - soak-test-carts
@@ -73,7 +81,7 @@ parameters:
   - name: "BYPASS_APIM"
     displayName: "BYPASS_APIM"
     type: boolean
-    default: False
+    default: True
     values:
       - False
       - True
